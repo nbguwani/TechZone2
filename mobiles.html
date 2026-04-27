@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Mobile Accessories</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #e8f5e9;
+            margin: 0;
+        }
+
+        header {
+            background: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        a {
+            display: block;
+            text-align: center;
+            margin: 10px;
+            color: #1b5e20;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        /* FLEX LAYOUT */
+        .item {
+            position: relative;
+            display: flex;
+            align-items: center;
+            background: white;
+            margin: 20px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 3px 6px gray;
+            gap: 20px;
+        }
+
+        .item img {
+            width: 200px;
+            height: 150px;
+            border-radius: 10px;
+        }
+
+        .details {
+            text-align: left;
+        }
+
+        .details h3 {
+            margin: 0;
+            color: #2e7d32;
+        }
+
+        .price {
+            color: #fdd835;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #2e7d32;
+            color: white;
+            padding: 8px 12px;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background: #1b5e20;
+        }
+
+        .offer {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: #fdd835;
+            color: black;
+            padding: 5px 10px;
+            font-size: 12px;
+            font-weight: bold;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px gray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Mobile Accessories</h1>
+    </header>
+
+    <a href="index.html">← Back Home</a>
+    <div class="item">
+        <div class="offer">SPECIAL OFFER</div>
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoKkto7087yErHPDESBvhfwxtQHDdz7DK1zg&s">
+
+        <div class="details">
+            <h3>vivo y1s smart phone</h3>
+            <p class="price"><del>Rs. 250,000/=</del> Rs. 235,000/=</p>
+            <p>Durable smartphone with strong performance and smooth display experience.</p>
+
+            <p>
+                <b>Material:</b> Premium Build<br>
+                <b>Compatibility:</b> Android
+            </p>
+
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+    </div>
+    <div class="item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1D1XbXhShrD7Znx3i9gupMnag-75ZJecACA&s ">
+
+        <div class="details">
+            <h3>samsung galaxy A17 </h3>
+            <p class="price">Rs.115369/=</p>
+            <p>Tempered glass protector with anti-scratch and anti-fingerprint coating.5G 256GB blue smart phone</p>
+            <p><b>Thickness:</b> 0.3mm<br>
+                <b>Type:</b> HD Clear
+            </p>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+    </div>
+    <div class="item">
+        <img
+            src="https://www.notebookcheck.net/typo3temp/_processed_/9/9/csm_4_zu_3_teaser_Huawei_P30_Pro_74961842bd.jpg ">
+
+        <div class="details">
+            <h3> huawei p30 pro</h3>
+            <p class="price">Rs.149990/=</p>
+            <p>Fast charging USB cable with strong braided design.Huawei P30 Pro Android smartphone.
+                Announced Mar 2019. Features 6.47″ display, Kirin 980 chipset, 4200 mAh battery, 512 GB storage,
+                8 GB RAM.
+            </p>
+            <p><b>Length:</b> 1m<br>
+                <b>Type:</b> Type-C / Lightning
+            </p>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+    </div>
+
+</body>
+
+</html>
